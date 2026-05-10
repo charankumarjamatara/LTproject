@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>L&T Project</title>
+
+    <!--Link to external CSS file-->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!--Link to Font Awesome CSS-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!--this is header section-->
+    <header>
+
+        <!--Left contact details-->
+        <div class="top-bar">
+        <div class="left">
+            <span>email: charan.jamatara24@sasi.ac.in</span>
+            <span>phone: 6302998045</span>
+        </div>
+
+        <!--right Icons-->
+        <div class="right">
+            <a href="https://www.linkedin.com/company/lntedutech/" target="_blank">
+                <i class="fa-brands fa-linkedin fa-2xl"></i>
+            </a>
+            <a href="https://www.facebook.com/lntedutech/" target="_blank">
+                <i class="fa-brands fa-facebook fa-2xl"></i>
+            </a>
+            <a href="https://x.com/lntedutech?lang=en" target="_blank">
+                <i class="fa-brands fa-twitter fa-2xl"></i> 
+            </a>
+        </div>
+        </div>
+
+        <!--nav bar-->
+        <nav class="navbar">
+            <a href="#banner" class="logo">L&T Edutech</a>
+
+            <!--Menu-->
+            <div class="nav-right">
+                <ul>
+                    <li><a href="#banner">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#about">About Us <i class="fa-solid fa-caret-down"></i></a>
+                        <ul class="submenu">
+                                <li><a href="#about">Team</a></li>
+                                <li><a href="#services">services</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+            <!--search box-->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass" onclick="searchSection()"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!--This is Banner Section-->
+    
+    <section id="banner">
+        <div class="banner-content">
+            <h1>Welcome to L&T Edutech</h1>
+            <p>Your partner in learning and development</p>
+            <button onclick="showMessage()">Get Started</button>
+        </div>
+    </section>
+
+    <!--This is the main content section-->
+
+    <!--About Section-->
+    <section id="about">
+        <div class="about-container">
+
+            <!--about section(Left)-->
+            <div class="about-content">
+                <h2>About Us</h2>
+                <p>L&T Edutech is a leading provider of educational technology solutions, dedicated to transforming the learning experience for students and educators worldwide. With a commitment to innovation and excellence, we offer a wide range of products and services designed to enhance teaching and learning outcomes.</p>
+                <button onclick="learnMore()">Know More</button>
+            </div>
+
+            <!--Image section(Right)-->
+            <div class="about-image">
+                <img src="CSS/image2.png" alt="About Us">
+            </div>
+        </div>
+    </section>
+
+    <!--Three blocks of Information-->
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="service-item">
+                <h4>Online Learning Platform</h4>
+                <p>Our online learning platform offers a comprehensive suite of tools and resources to facilitate remote education, including interactive lessons, assessments, and collaboration features.</p>
+            </div>
+            <div class="service-item">
+                <h4>Educational Content Development</h4>
+                <p>We create high-quality educational content tailored to the needs of students and educators, covering a wide range of subjects and grade levels.</p>
+            </div>
+            <div class="service-item">
+                <h4>Teacher Training Programs</h4>
+                <p>Our teacher training programs are designed to equip educators with the skills and knowledge needed to effectively integrate technology into their teaching practices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!--Place one Background Image with Full Width, Place one paragraph with normal button.-->
+
+    <section id="highlight">
+        <div>
+            <h2>Empowering Students with Industry Skills</h2>
+            <p>At L&T Edutech, we are committed to providing students with the skills and knowledge they need to succeed in the modern workforce. Our programs are designed in collaboration with industry experts to ensure that our students are well-prepared for the challenges of tomorrow.</p>
+            <button onclick="learnMore()">Learn More</button>
+        </div>
+    </section>
+
+    <!--Embed maps and contact information-->
+
+    <section id="contact">
+        <div class="contact-container">
+        <div class="map">
+            <iframe src="https://maps.google.com/maps?q=hyderabad&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="250"></iframe>
+        </div>
+        <!--contact form-->
+        <div class="form">
+            <form onsubmit="submitForm(event)">
+                <h2>Get in Touch</h2>
+                <input type="text" placeholder="Full Name">
+                <br><br>
+                <input type="email" placeholder="Email Address">
+                <br><br>
+                <textarea placeholder="Your message"></textarea>
+                <br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        </div>
+    </section>
+
+    <!--This is Footer Section-->
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>L&T EduTech</h3>
+                <p>Empowering students with industry-ready skills through
+        practical learning and innovation.</p>
+            </div>
+
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Our Programs</h4>
+            <ul>
+                <li>Industry Courses</li>
+                <li>Hands-on Training</li>
+                <li>Career Support</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Subscribe</h4>
+            <p>Get updates on latest courses and opportunities.</p>
+            <input type="email" placeholder="Please enter your email">
+            <button onclick="subcribe()">Subscribe</button>
+        </div>
+        </div>
+    </footer>
+
+
+    <!--this is the link to the JavaScript-->
+    <script src="JavaScript/script.js"></script>
+    
+</body>
+</html>
